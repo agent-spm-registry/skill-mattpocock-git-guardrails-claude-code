@@ -1,0 +1,13 @@
+name: "git-guardrails-claude-code"
+scope: "@mattpocock"
+version: "1.0.0"
+description: "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code."
+license: "MIT"
+author: "mattpocock"
+entry: "SKILL.md"
+upstream:
+  repo: "mattpocock/skills"
+  branch: "main"
+  path: "skills/misc/git-guardrails-claude-code"
+  commit: "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+  url: "https://github.com/mattpocock/skills/tree/main/skills/misc/git-guardrails-claude-code"
